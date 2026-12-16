@@ -295,7 +295,7 @@ Given a linear Gaussian system, as in Equation \ref{eqn:Linear-Gaussian-system},
 \begin{equation}\label{eqn:Linear-Gaussian-system-posterior}
   \boxed{\begin{split}
     p(\vec{x}|\vec{y})&=\mathcal{N}(\vec{x}|\vec{\mu}_{x|y},\vec{\Sigma}_{x|y}) \\
-	\vec{\Sigma}_{x|y}&=\vec{\Sigma}_x^{-1}+\vec{W}^T\vec{\Sigma}_y^{-1}\vec{W} \\
+	\vec{\Sigma}_{x|y}&=\left(\vec{\Sigma}_x^{-1}+\vec{W}^T\vec{\Sigma}_y^{-1}\vec{W}\right)^{-1} \\
 	\vec{\mu}_{x|y}&=\vec{\Sigma}_{x|y}\left[\vec{W}^T\vec{\Sigma}_y^{-1}(\vec{y}-\vec{\mu}_y)+\vec{\Sigma}_x^{-1}\vec{\mu}_x\right]
   \end{split}}
 \end{equation}
